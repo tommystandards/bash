@@ -1,6 +1,8 @@
 ---
 name: error-handling
 description: Use when writing or reviewing a Bash script's strict mode, failure checks, error messages, exit statuses or trap cleanup.
+metadata:
+  always-on: true
 ---
 
 # Bash error handling
