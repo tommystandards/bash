@@ -20,14 +20,14 @@ Each convention lives in full in the skill that applies it, so invoking the skil
 
 ### Load the conventions in an agent session
 
-Every tjentic plugin is installed from one marketplace, `tommystandards/marketplace`, as `<name>@tjentic`, at the commit it pins. This repository publishes no marketplace of its own. Once `bash` is listed in the marketplace's [`plugins.toml`](https://github.com/tommystandards/marketplace/blob/main/plugins.toml), register the marketplace and install it in the intended checkout.
+Every tommystandards plugin is installed from one marketplace, `tommystandards/marketplace`, as `<name>@tommystandards`, at the commit it pins. This repository publishes no marketplace of its own. Once `bash` is listed in the marketplace's [`plugins.toml`](https://github.com/tommystandards/marketplace/blob/main/plugins.toml), register the marketplace and install it in the intended checkout.
 
-- **Claude Code.** Run `claude plugin marketplace add tommystandards/marketplace`, then `claude plugin install bash@tjentic --scope local`.
-- **Codex.** Run `codex plugin marketplace add tommystandards/marketplace`, then `codex plugin add bash@tjentic`.
+- **Claude Code.** Run `claude plugin marketplace add tommystandards/marketplace`, then `claude plugin install bash@tommystandards --scope local`.
+- **Codex.** Run `codex plugin marketplace add tommystandards/marketplace`, then `codex plugin add bash@tommystandards`.
 
 For an existing project, run `repo-standards apply . --select bash` from [plugin-template](https://github.com/tommystandards/plugin-template#set-up-a-repository) to select it in both clients' project settings.
 
-This plugin ships no hooks. For a pull request or working change, use [the shared `dev:review` skill](https://github.com/tommystandards/dev-standards) to review the whole change against its adopted standards.
+This plugin ships no hooks. For a pull request or working change, use [the shared `dev:review` skill](https://github.com/tommystandards/dev) to review the whole change against its adopted standards.
 
 ## Layout
 
