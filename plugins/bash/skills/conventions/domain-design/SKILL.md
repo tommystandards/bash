@@ -2,10 +2,10 @@
 name: domain-design
 description: Use when deciding whether a task belongs in a shell script, or designing a script's arguments, environment variables, input and output streams, exit status or data.
 metadata:
-  covers-files: ["**/*.sh", "**/*.bash"]
-  covers-text: {"**/*": ["#!/usr/bin/env bash", "#!/bin/bash", "#!/usr/bin/env sh", "#!/bin/sh"]}
-  loads-on: {write: scripts/export.sh}
-  not-on: {write: src/export.py}
+  covers-files: ["**/*.sh", "**/*.bash", "**/bin/*", "**/scripts/*"]
+  covers-text: {"**/*": ["#!/bin/", "#! /bin/", "#!/usr/bin/bash", "#!/usr/bin/sh", "#!/usr/bin/dash", "#!/usr/bin/env bash", "#!/usr/bin/env sh", "#!/usr/bin/env dash", "#!/usr/bin/env -S bash"]}
+  loads-on: {write: bin/export}
+  not-on: {write: .github/workflows/ci.yml}
 ---
 
 # Bash domain design

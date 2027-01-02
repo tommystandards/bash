@@ -2,10 +2,10 @@
 name: project-layout
 description: Use when creating a shell script or a repository of scripts, placing a command, library or test, or ordering the parts of a script.
 metadata:
-  covers-new-files: ["**/*.sh", "**/*.bash"]
-  covers-text: {"**/*": ["#!/usr/bin/env bash", "#!/bin/bash", "#!/usr/bin/env sh", "#!/bin/sh"]}
-  loads-on: {create: scripts/export.sh}
-  not-on: {write: scripts/export.sh}
+  covers-new-files: ["**/*.sh", "**/*.bash", "**/bin/*", "**/scripts/*", "**/*.bats"]
+  covers-text: {"**/*": ["#!/bin/", "#! /bin/", "#!/usr/bin/bash", "#!/usr/bin/sh", "#!/usr/bin/dash", "#!/usr/bin/env bash", "#!/usr/bin/env sh", "#!/usr/bin/env dash", "#!/usr/bin/env -S bash"]}
+  loads-on: {create: bin/export}
+  not-on: {write: bin/export}
 ---
 
 # Bash project layout

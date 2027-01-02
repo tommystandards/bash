@@ -5,7 +5,7 @@ metadata:
   covers-files: ["**/*.bats", "**/test_helper/**"]
   covers-commands: ["bats"]
   loads-on: {write: tests/export.bats}
-  not-on: {write: scripts/export.sh}
+  not-on: {write: bin/export}
 ---
 
 # Bash testing

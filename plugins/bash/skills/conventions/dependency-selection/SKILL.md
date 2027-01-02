@@ -2,9 +2,9 @@
 name: dependency-selection
 description: Use when writing or reviewing shell that calls an external command, parses JSON or other structured data, downloads a tool, or relies on GNU or BSD behaviour.
 metadata:
-  covers-files: ["**/*.sh", "**/*.bash"]
-  covers-text: {"**/*": ["#!/usr/bin/env bash", "#!/bin/bash", "#!/usr/bin/env sh", "#!/bin/sh"], ".github/**/*.yml": ["run: "], ".github/**/*.yaml": ["run: "], "**/action.yml": ["run: "], "**/action.yaml": ["run: "]}
-  loads-on: {write: scripts/export.sh}
+  covers-files: ["**/*.sh", "**/*.bash", "**/bin/*", "**/scripts/*", ".github/**/*.yml", ".github/**/*.yaml", "**/action.yml", "**/action.yaml"]
+  covers-text: {"**/*": ["#!/bin/", "#! /bin/", "#!/usr/bin/bash", "#!/usr/bin/sh", "#!/usr/bin/dash", "#!/usr/bin/env bash", "#!/usr/bin/env sh", "#!/usr/bin/env dash", "#!/usr/bin/env -S bash"]}
+  loads-on: {write: .github/workflows/ci.yml}
   not-on: {write: src/export.py}
 ---
 
