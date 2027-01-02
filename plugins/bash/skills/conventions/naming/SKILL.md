@@ -1,6 +1,11 @@
 ---
 name: naming
 description: Use when naming or renaming a shell script, sourced library, function, variable or environment variable.
+metadata:
+  covers-files: ["**/*.sh", "**/*.bash", "**/bin/*", "**/scripts/*"]
+  covers-text: {"**/*": ["#!/bin/", "#! /bin/", "#!/usr/bin/bash", "#!/usr/bin/sh", "#!/usr/bin/dash", "#!/usr/bin/env bash", "#!/usr/bin/env sh", "#!/usr/bin/env dash", "#!/usr/bin/env -S bash"]}
+  loads-on: {write: bin/export}
+  not-on: {write: .github/workflows/ci.yml}
 ---
 
 # Bash naming

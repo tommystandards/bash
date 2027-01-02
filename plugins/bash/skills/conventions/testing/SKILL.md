@@ -1,6 +1,11 @@
 ---
 name: testing
 description: Use when writing, reviewing, laying out or running bats tests for shell scripts, including stubbing commands and isolating the filesystem.
+metadata:
+  covers-files: ["**/*.bats", "**/test_helper/**"]
+  covers-commands: ["bats"]
+  loads-on: {write: tests/export.bats}
+  not-on: {write: bin/export}
 ---
 
 # Bash testing

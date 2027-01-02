@@ -1,6 +1,11 @@
 ---
 name: code-style
 description: "Use when writing, editing or reviewing Bash, in a script or inline such as a CI run: step: quoting, tests, functions, arrays, reading input, globbing or formatting."
+metadata:
+  covers-files: ["**/*.sh", "**/*.bash", "**/bin/*", "**/scripts/*", "**/*.bats", ".github/**/*.yml", ".github/**/*.yaml", "**/action.yml", "**/action.yaml"]
+  covers-text: {"**/*": ["#!/bin/", "#! /bin/", "#!/usr/bin/bash", "#!/usr/bin/sh", "#!/usr/bin/dash", "#!/usr/bin/env bash", "#!/usr/bin/env sh", "#!/usr/bin/env dash", "#!/usr/bin/env -S bash"]}
+  loads-on: {write: .github/workflows/ci.yml}
+  not-on: {write: src/export.py}
 ---
 
 # Bash code style

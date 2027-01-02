@@ -1,6 +1,13 @@
 ---
 name: toolchain
 description: Use when choosing between Bash and POSIX sh, writing a shebang, configuring ShellCheck or shfmt, or setting up the shell lint and test gate.
+metadata:
+  covers-files: ["**/.shellcheckrc"]
+  covers-new-files: ["**/*.sh", "**/*.bash", "**/bin/*", "**/scripts/*"]
+  covers-text: {"**/*": ["#!/bin/", "#! /bin/", "#!/usr/bin/bash", "#!/usr/bin/sh", "#!/usr/bin/dash", "#!/usr/bin/env bash", "#!/usr/bin/env sh", "#!/usr/bin/env dash", "#!/usr/bin/env -S bash"], ".github/**/*.yml": ["shellcheck", "shfmt"], ".github/**/*.yaml": ["shellcheck", "shfmt"], "**/action.yml": ["shellcheck", "shfmt"], "**/action.yaml": ["shellcheck", "shfmt"], "**/Makefile": ["shellcheck", "shfmt"], "**/justfile": ["shellcheck", "shfmt"], "**/.pre-commit-config.yaml": ["shellcheck", "shfmt"]}
+  covers-commands: ["shellcheck", "shfmt"]
+  loads-on: {run: shellcheck bin/export}
+  not-on: {write: README.md, text: ShellCheck and shfmt}
 ---
 
 # Bash toolchain
