@@ -2,7 +2,10 @@
 name: error-handling
 description: Use when writing or reviewing a Bash script's strict mode, failure checks, error messages, exit statuses or trap cleanup.
 metadata:
-  always-on: true
+  covers-files: ["**/*.sh", "**/*.bash"]
+  covers-text: {"**/*": ["#!/usr/bin/env bash", "#!/bin/bash", "#!/usr/bin/env sh", "#!/bin/sh"], ".github/**/*.yml": ["run: "], ".github/**/*.yaml": ["run: "], "**/action.yml": ["run: "], "**/action.yaml": ["run: "]}
+  loads-on: {write: scripts/export.sh}
+  not-on: {write: src/export.py}
 ---
 
 # Bash error handling

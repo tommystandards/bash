@@ -1,6 +1,11 @@
 ---
 name: dependency-selection
 description: Use when writing or reviewing shell that calls an external command, parses JSON or other structured data, downloads a tool, or relies on GNU or BSD behaviour.
+metadata:
+  covers-files: ["**/*.sh", "**/*.bash"]
+  covers-text: {"**/*": ["#!/usr/bin/env bash", "#!/bin/bash", "#!/usr/bin/env sh", "#!/bin/sh"], ".github/**/*.yml": ["run: "], ".github/**/*.yaml": ["run: "], "**/action.yml": ["run: "], "**/action.yaml": ["run: "]}
+  loads-on: {write: scripts/export.sh}
+  not-on: {write: src/export.py}
 ---
 
 # Bash dependency selection

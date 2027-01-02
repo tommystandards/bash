@@ -1,6 +1,13 @@
 ---
 name: toolchain
 description: Use when choosing between Bash and POSIX sh, writing a shebang, configuring ShellCheck or shfmt, or setting up the shell lint and test gate.
+metadata:
+  covers-files: ["**/.shellcheckrc"]
+  covers-new-files: ["**/*.sh", "**/*.bash"]
+  covers-text: {"**/*": ["#!/usr/bin/env bash", "#!/bin/bash", "#!/usr/bin/env sh", "#!/bin/sh", "shellcheck", "shfmt"]}
+  covers-commands: ["shellcheck", "shfmt"]
+  loads-on: {run: shellcheck scripts/export.sh}
+  not-on: {write: scripts/export.sh}
 ---
 
 # Bash toolchain
